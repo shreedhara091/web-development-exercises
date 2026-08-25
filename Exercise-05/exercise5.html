@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boxes layout</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            position: sticky;
+            top: 0%;
+        }
+
+        nav {
+            background-color: blue;
+            height: 45px;
+        }
+
+        main {
+            background-color: yellow;
+            color: white;
+            padding: 23px;
+            margin: 0;
+            /* margin-top: 0px; */
+        }
+
+        .first {
+            background-color: red;
+            margin: 20px 22px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .box1 {
+            margin: 20px;
+            background-color: brown;
+            /* padding: 10px; */
+            width: 200px;
+            height: 200px;
+            /* border: 1px solid black; */
+            display: inline-block;
+        }
+
+        .box2 {
+            margin: 20px;
+            background-color: green;
+            /* padding: 10px; */
+            width: 200px;
+            height: 200px;
+            /* border: 1px solid black; */
+            display: inline-block;
+
+        }
+
+        footer {
+            height: 45px;
+            background-color: black;
+            /* color: white; */
+            /* text-align: center; */
+        }
+
+        .second {
+            /* background-color: blue; */
+            color: rgb(164, 75, 75);
+            margin: 300px 350px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+            border: 2px solid black;
+            font-size: 2em;
+        }
+
+        .circle {
+            background-color: red;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            position: fixed;
+            top: 80%;
+            left: 90%;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav></nav>
+    </header>
+    <main>
+        <div class="first">
+            <div class="box1"></div>
+            <div class="box2"></div>
+        </div>
+        <div class="second">
+            Welcome to Web Developmnent Course
+        </div>
+        <div class="circle"></div>
+    </main>
+    <footer>
+
+    </footer>
+
+
+
+
+</body>
+
+</html>
