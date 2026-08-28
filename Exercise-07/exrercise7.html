@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ultraudit front page</title>
+    <style>
+        * {
+            font-family: "Segoe UI";
+        }
+
+        @media only screen and (max-width:500px) {
+            .media {
+                display: flex;
+            }
+
+            header {
+                transition: none;
+            }
+
+            .container2 {
+                display: block;
+                padding-top: 24px;
+            }
+
+            .container1 img {
+                transition: none;
+            }
+
+            .container2 ul {
+                display: none;
+            }
+
+            .container3 {
+                margin: -50px 0 0 22px;
+            }
+
+            .container3 .first-img {
+                display: none;
+            }
+
+            .first-anc,
+            span {
+                display: none;
+            }
+
+            .container6 {
+                margin-bottom: 0;
+
+            }
+
+            .child-container2 {
+                justify-content: center;
+            }
+        }
+
+        header {
+            display: flex;
+            margin-left: 26px;
+            margin-right: 26px;
+        }
+
+        nav {
+            display: flex;
+            width: 100%;
+            margin: 26px;
+
+        }
+
+        li a {
+            text-decoration: none;
+            color: rgb(99, 67, 67);
+            font-family: "Segoe UI";
+
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+        }
+
+        .container1 {
+            display: flex;
+            gap: 23px;
+            width: 100%;
+        }
+
+        .container2 {
+            width: 100%;
+        }
+
+        .container3 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 23px;
+            justify-content: end;
+            align-items: center;
+            width: 100%;
+        }
+
+        .first-anc {
+            border: 2px solid black;
+            text-decoration: none;
+            font-size: 15px;
+            font-family: "Segoe UI";
+            text-transform: uppercase;
+            color: black;
+            height: 25px;
+            padding: 15px 10px;
+            text-align: center;
+            font-weight: bolder;
+            border-radius: 5px;
+        }
+
+        .first-img {
+            width: 12px;
+        }
+
+        .container3 :nth-child(2) {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 15px;
+            color: rgb(99, 67, 67);
+        }
+
+        span {
+            text-align: center;
+        }
+
+        .container4 h1 {
+            text-align: center;
+            /* padding: 6px; */
+            font-weight: 400;
+            margin-bottom: 0px;
+            font-size: 3em;
+        }
+
+        .container4 p {
+            text-align: center;
+            font-size: 25px;
+            padding: 40px;
+            margin-left: 150px;
+            margin-right: 150px;
+        }
+
+        .container4 main {
+            text-align: center;
+            border-radius: 5px;
+            background-color: rgb(76, 166, 197);
+            padding: 15px;
+            margin-left: 450px;
+            margin-right: 450px;
+            color: white;
+            text-transform: uppercase;
+            font-size: 15px;
+            font-weight: bold;
+
+
+        }
+
+        .container5 {
+            display: flex;
+            /* margin:100px; */
+            margin: 50px 100px 50px 120px;
+
+        }
+
+        .child-container1 {
+            display: flex;
+            width: 100%;
+            align-items: baseline
+        }
+
+        .child-container1 h3 {
+            margin-left: 10px;
+            font-weight: 400;
+            font-size: 2em;
+        }
+
+        .child-container1 small a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .box {
+            background-color: antiquewhite;
+        }
+
+        .container6 {
+            display: grid;
+            grid-template-areas: "english spanish German"
+                "Italian French BrazilianPortuguese"
+                "Chinese Japanese Korean";
+            gap: 20px 20px;
+            text-align: center;
+            justify-content: center;
+            align-content: center;
+
+        }
+
+
+        .box1 {
+            grid-area: english;
+            width: 300px;
+            border-radius: 5px;
+            /* padding: 10px; */
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box2 {
+            grid-area: spanish;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box3 {
+            grid-area: German;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+
+        }
+
+        .box4 {
+            grid-area: Italian;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box5 {
+            grid-area: French;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box6 {
+            grid-area: BrazilianPortuguese;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box7 {
+            grid-area: Chinese;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box8 {
+            grid-area: Japanese;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box9 {
+            grid-area: Korean;
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+        }
+
+        .box10 {
+            width: 300px;
+            border-radius: 5px;
+            height: 200px;
+            width: 350px;
+
+        }
+
+        .box1 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box1 .second {
+            font-size: 10px;
+        }
+
+        .box2 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+        }
+
+        .box2 .second {
+            font-size: 10px;
+
+        }
+
+        .box3 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box3 .second {
+            font-size: 10px;
+        }
+
+        .box4 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box4 .second {
+            font-size: 10px;
+        }
+
+        .box5 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box5 .second {
+            font-size: 10px;
+        }
+
+        .box6 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box6 .second {
+            font-size: 10px;
+        }
+
+        .box7 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box7 .second {
+            font-size: 10px;
+        }
+
+        .box8 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box8 .second {
+            font-size: 10px;
+        }
+
+        .box9 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box9 .second {
+            font-size: 10px;
+        }
+
+        .box10 main {
+            border-radius: 10px;
+            background-color: rgb(46, 152, 46);
+            padding: 10px;
+            color: white;
+            font-weight: bolder;
+            margin-left: 85px;
+            margin-right: 85px;
+            font-size: 10px;
+
+        }
+
+        .box10 .second {
+            font-size: 10px;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header>
+        <nav>
+            <div class="container1">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2.png" alt="UltraEdit"
+                    width="130">
+
+                <div class="container2">
+                    <ul>
+                        <li><a href="#">Products <img src="svg.png.svg" alt="svg" height="6px"> </a></li>
+                        <li><a href="#">Pricing <img src="svg.png.svg" alt="svg" height="6px"></a></li>
+                        <li><a href="#">Resources <img src="svg.png.svg" alt="svg" height="6px"></a></li>
+                        <li><a href="#">Our Company <img src="svg.png.svg" alt="svg" height="6px"></a></li>
+                    </ul>
+                </div>
+                <div class="container3">
+                    <a class="first-anc " href="#">buy now</a>
+                    <a href="#"><img class="first-img" src="internet.png" alt="language">
+                        <span>
+                            English
+                        </span>
+                    </a>
+                    <a href="#"><img src="lightbulb.png" alt="search" width="10"></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container4">
+        <h1>
+            Download <Strong>UltraEdit</Strong> for Windows &nbsp;<a href="#" alt="rating"><img
+                    src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png" height="20px"></a>
+        </h1>
+        <p>
+            Download and try UltraEdit before you buy it! This download includes the full Windows version of the text
+            editor.
+        </p>
+        <main>download mac or linux version</main>
+    </div>
+    <div class="container5">
+        <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_logo_icon_white.png" width="75px"
+            alt="symbol">
+        <div class="child-container1">
+            <h3>Download UltraEdit</h3>
+            <small> v2025.0 (released 2025-06-06) | <a href="#">Hotfix Information</a></small>
+        </div>
+    </div>
+    <div class="container6">
+
+        <div class=" box box1">
+            <h2>English</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2"></div>
+            <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                64053772EBB</p>
+
+        </div>
+        <div class=" box box2">
+            <h2>Spanish</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box3">
+            <h2>German</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box4">
+            <h2> Chinese</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box5">
+            <h2>Italian </h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box6">
+            <h2>French </h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box7">
+            <h2>BrazilianPortuguese</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box8">
+            <h2>Chinese </h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box9">
+            <h2>Japanese</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C1288882
+                    64053772EBB</p>
+            </div>
+        </div>
+        <div class=" box box10">
+            <h2> Korea</h2>
+            <main>Download 64-bit</main>
+            <small class="first">SHA256</small>
+            <div class="child-container2">
+                <p class="second">9D1BDB4E51D6333CB226C43A5C76146C4B909B228C4A7C128888
+                    264053772EBB</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</body>
+
+</html>
